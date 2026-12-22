@@ -238,7 +238,7 @@ delhi-ncr-resale-crm-analysis/
 ```
 
 ### How to Explore
-- **Live Interactive Workbook:** `[Paste your Google Sheets link here]` *(Set to Viewer access)*
+- **Live Interactive Workbook:** `[https://docs.google.com/spreadsheets/d/1nKs3wRP-6hCi5h92-dtMDVASCn3cP-MOo7GM0QIf6IY/edit?usp=sharing]` *(Set to Viewer access)*
 - **Offline Workbook:** Download `crm_analysis_workbook.xlsx` and open in Excel or upload to Google Sheets to inspect formulas, Pivot Tables, and charts across all 11 tabs.
 - **Written Report:** Open `crm_analysis_report.pdf` directly inside GitHub's PDF viewer.
 
